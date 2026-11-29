@@ -14,8 +14,8 @@
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&amp;display=swap"
       rel="stylesheet"
     >
-    <link rel="stylesheet" href="./styles.css?v=16">
-    <link rel="stylesheet" href="./detail.css?v=4">
+    <link rel="stylesheet" href="./styles.css?v=18">
+    <link rel="stylesheet" href="./detail.css?v=5">
     <link rel="stylesheet" href="./motion.css?v=3">
     <script src="./site.js?v=4" defer></script>
     <script src="./motion.js?v=2" defer></script>
@@ -93,7 +93,7 @@
       }
     </script>
   </head>
-  <body>
+  <body class="works-page">
     <a class="skip" href="#main">本文へ移動</a>
 
     <header class="site-header">
@@ -119,7 +119,7 @@
             </ol>
           </nav>
           <h1>Webサイト制作事例</h1>
-          <p class="detail-intro">実際に操作できる会議支援サービス・美容室・カフェ・建築設計事務所のデモサイト、4業種のデザインサンプルです。写真や文章の見せ方、予約や問い合わせへの案内を、制作例ごとに紹介します。</p>
+          <p class="detail-intro">掲載している5件は、架空の店舗・事業を想定したデモサイトです。写真や文章の見せ方、予約や問い合わせへの案内を、制作例ごとに紹介します。</p>
           <div class="actions" data-consultation-target>
             <a class="button primary" href="./contact.html">無料で制作を相談する</a>
             <a class="button secondary" href="./#works">トップの制作事例に戻る</a>
@@ -128,147 +128,82 @@
       </div>
 
       <div class="wrap detail-body">
-        <p class="detail-credit">制作 <a href="./#about">植西 陽都（NextSprings）</a></p>
+        <p class="detail-credit">制作 <a href="./index.html#about">植西 陽都（NextSprings）</a></p>
 
-        <article class="detail-case" id="matomarun-site" aria-labelledby="case-matomarun-site">
-          <span class="eyebrow" lang="en" aria-hidden="true" data-reveal>DEMO SITE</span>
-          <h2 id="case-matomarun-site">まとまるん</h2>
-          <p>会議の発言から決定事項とタスクが図にまとまる様子を、画面で体験できるサービス紹介サイトです。</p>
+        <article class="detail-case" id="ayaori" aria-labelledby="case-ayaori">
+          <span class="eyebrow">フランス料理店のデモサイト</span>
+          <h2 id="case-ayaori">綾織</h2>
+          <p>町家の写真で店の雰囲気を伝え、スマホでは画面下から予約デモへ進めるようにしました。</p>
           <div class="site-preview">
             <div class="site-preview-bar" aria-hidden="true"></div>
             <div class="site-preview-screen">
-              <iframe
-                src="https://ue070924-source.github.io/matomarun-site/"
-                title="まとまるんのトップページ"
-                loading="lazy"
-                sandbox="allow-scripts allow-same-origin"
-                referrerpolicy="no-referrer"
-                tabindex="-1"
-                inert
-              ></iframe>
+              <img src="./assets/works-ayaori.webp" alt="夕暮れの町家を背景に、綾織の店名と予約ボタンを配置した画面" width="1200" height="750" loading="lazy" decoding="async">
             </div>
-            <a
-              class="site-preview-link"
-              href="https://ue070924-source.github.io/matomarun-site/"
-              target="_blank"
-              rel="noopener"
-              aria-label="まとまるんの公開サイトを開く（新しいタブ）"
-            >公開サイトを開く</a>
+            <a class="site-preview-link" href="https://ue070924-source.github.io/ayaori/" target="_blank" rel="noopener" aria-label="綾織の公開サイトを開く（新しいタブ）">
+              公開サイトを開く <span aria-hidden="true">↗</span>
+            </a>
           </div>
-          <p>機能紹介から導入の流れ、料金プランへと読み進められます。サービスや掲載している導入例は架空です。</p>
-        </article>
-
-        <article class="detail-case" id="noemie-aoyama" aria-labelledby="case-noemie-aoyama">
-          <span class="eyebrow" lang="en" aria-hidden="true" data-reveal>DEMO SITE</span>
-          <h2 id="case-noemie-aoyama" lang="en">NOÉMIE AOYAMA</h2>
-          <p>髪質改善と骨格補正カットをテーマに、メニューと料金、スタイル写真、担当スタイリストを紹介する美容室サイトです。</p>
-          <div class="site-preview">
-            <div class="site-preview-bar" aria-hidden="true"></div>
-            <div class="site-preview-screen">
-              <iframe
-                src="https://ue070924-source.github.io/noemie-aoyama/"
-                title="NOÉMIE AOYAMAのトップページ"
-                loading="lazy"
-                sandbox="allow-scripts allow-same-origin"
-                referrerpolicy="no-referrer"
-                tabindex="-1"
-                inert
-              ></iframe>
-            </div>
-            <a
-              class="site-preview-link"
-              href="https://ue070924-source.github.io/noemie-aoyama/"
-              target="_blank"
-              rel="noopener"
-              aria-label="NOÉMIE AOYAMAの公開サイトを開く（新しいタブ）"
-            >公開サイトを開く</a>
-          </div>
-          <p>初めて来店する方が施術を選び、アクセスを調べて予約へ進める構成です。</p>
-        </article>
-
-        <article class="detail-case" id="japan-coffee" aria-labelledby="case-coffee">
-          <span class="eyebrow" lang="en" aria-hidden="true" data-reveal>DEMO SITE</span>
-          <h2 id="case-coffee" lang="en">JAPAN COFFEE</h2>
-          <p>国産コーヒーを扱うカフェを想定したデモサイトです。最初に写真でお店の雰囲気を伝え、豆・焙煎・抽出のこだわりを順に紹介。メニューではドリンクの写真・説明・価格を確認でき、最後にアクセスと営業時間を案内します。</p>
-          <div class="site-preview">
-            <div class="site-preview-bar" aria-hidden="true"></div>
-            <div class="site-preview-screen">
-              <iframe
-                src="https://ue070924-source.github.io/japan-cofe-2.0/"
-                title="JAPAN COFFEEのトップページ"
-                loading="lazy"
-                sandbox="allow-scripts allow-same-origin"
-                referrerpolicy="no-referrer"
-                tabindex="-1"
-                inert
-              ></iframe>
-            </div>
-            <a
-              class="site-preview-link"
-              href="https://ue070924-source.github.io/japan-cofe-2.0/"
-              target="_blank"
-              rel="noopener"
-              aria-label="JAPAN COFFEEの公開サイトを開く（新しいタブ）"
-            >公開サイトを開く</a>
-          </div>
-          <p>お店の雰囲気と、来店前に必要なメニューや営業時間を1ページにまとめた例です。</p>
         </article>
 
         <article class="detail-case" id="nexform" aria-labelledby="case-nexform">
-          <span class="eyebrow" lang="en" aria-hidden="true" data-reveal>DEMO SITE</span>
+          <span class="eyebrow">建築設計事務所のデモサイト</span>
           <h2 id="case-nexform" lang="en">NEXFORM ARCHITECTS</h2>
-          <p>商業施設・オフィス・ビルを扱う建築設計事務所を想定したデモサイトです。トップから施工事例、設計の考え方、事業領域、設計の流れ、問い合わせへ進める構成です。写真を大きく扱い、空間の印象と、相談するときに必要な情報を順に伝えます。</p>
+          <p>建築写真と施工事例を中心に、家づくりの考え方を読んでから相談に進める構成です。</p>
           <div class="site-preview">
             <div class="site-preview-bar" aria-hidden="true"></div>
             <div class="site-preview-screen">
-              <iframe
-                src="https://ue070924-source.github.io/nexform/"
-                title="NEXFORM ARCHITECTSのトップページ"
-                loading="lazy"
-                sandbox="allow-scripts allow-same-origin"
-                referrerpolicy="no-referrer"
-                tabindex="-1"
-                inert
-              ></iframe>
+              <img src="./assets/works-nexform.webp" alt="住宅の写真と建築設計事務所の紹介を配置した画面" width="1200" height="750" loading="lazy" decoding="async">
             </div>
-            <a
-              class="site-preview-link"
-              href="https://ue070924-source.github.io/nexform/"
-              target="_blank"
-              rel="noopener"
-              aria-label="NEXFORM ARCHITECTSの公開サイトを開く（新しいタブ）"
-            >公開サイトを開く</a>
+            <a class="site-preview-link" href="https://ue070924-source.github.io/nexform/" target="_blank" rel="noopener" aria-label="NEXFORM ARCHITECTSの公開サイトを開く（新しいタブ）">
+              公開サイトを開く <span aria-hidden="true">↗</span>
+            </a>
           </div>
-          <p>掲載している建築案件は架空のコンセプトです。末尾の問い合わせフォームは画面の見本です。</p>
         </article>
 
-        <section class="detail-case" id="design-samples" aria-labelledby="design-samples-heading">
-          <span class="eyebrow" lang="en" aria-hidden="true" data-reveal>DESIGN SAMPLES</span>
-          <h2 id="design-samples-heading">業種別デザインサンプル</h2>
-          <p>架空の店舗・事業を想定した画面例です。業種ごとに、最初に伝える情報と次の行動を変えています。</p>
-          <div class="sample-grid">
-            <article data-reveal>
-              <img src="./assets/toki-hair-concept-preview.webp" alt="内装写真と施術メニューを配置した美容室サイトの画面例" width="1200" height="750" loading="lazy" decoding="async">
-              <h3>美容室・サロン</h3>
-              <p>内装写真で来店時の雰囲気を伝え、施術メニューを見てから予約へ進める構成です。</p>
-            </article>
-            <article data-reveal data-delay="1">
-              <img src="./assets/kino-concept-preview.webp" alt="木造住宅の写真と施工事例への案内を配置した工務店サイトの画面例" width="1200" height="750" loading="lazy" decoding="async">
-              <h3>工務店・リフォーム</h3>
-              <p>住宅写真を大きく見せ、家づくりの特徴と施工事例を確認してから相談へ進める構成です。</p>
-            </article>
-            <article data-reveal>
-              <img src="./assets/hiyori-concept-preview.webp" alt="料理写真とお品書きを配置した飲食店サイトの画面例" width="1200" height="750" loading="lazy" decoding="async">
-              <h3>飲食店</h3>
-              <p>料理の写真とお品書きでお店を紹介し、来店前にアクセスを調べられる構成です。</p>
-            </article>
-            <article data-reveal data-delay="1">
-              <img src="./assets/yohaku-concept-preview.webp" alt="撮影ジャンルごとに作品を案内する写真家サイトの画面例" width="1200" height="750" loading="lazy" decoding="async">
-              <h3>個人事業・写真家</h3>
-              <p>撮影ジャンルごとに作品を見せ、希望に近い写真を見つけた方を依頼先へ案内する構成です。</p>
-            </article>
+        <article class="detail-case" id="noemie-aoyama" aria-labelledby="case-noemie-aoyama">
+          <span class="eyebrow">美容室のデモサイト</span>
+          <h2 id="case-noemie-aoyama" lang="en">NOÉMIE AOYAMA</h2>
+          <p>仕上がり写真と施術メニュー・料金を見比べ、予約前に自分に合う施術を検討できる構成です。</p>
+          <div class="site-preview">
+            <div class="site-preview-bar" aria-hidden="true"></div>
+            <div class="site-preview-screen">
+              <img src="./assets/works-noemie.webp" alt="美容室の店名とヘアスタイルの写真を配置した画面" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
+            <a class="site-preview-link" href="https://ue070924-source.github.io/noemie-aoyama/" target="_blank" rel="noopener" aria-label="NOÉMIE AOYAMAの公開サイトを開く（新しいタブ）">
+              公開サイトを開く <span aria-hidden="true">↗</span>
+            </a>
           </div>
-        </section>
+        </article>
+
+        <article class="detail-case" id="matomarun-site" aria-labelledby="case-matomarun-site">
+          <span class="eyebrow">会議支援サービスのデモサイト</span>
+          <h2 id="case-matomarun-site">まとまるん</h2>
+          <p>会議の発言が決定事項やタスクにまとまる様子を、デモ画面で体験できます。</p>
+          <div class="site-preview">
+            <div class="site-preview-bar" aria-hidden="true"></div>
+            <div class="site-preview-screen">
+              <img src="./assets/works-matomarun.webp" alt="会議の発言を図にまとめるサービスの紹介画面" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
+            <a class="site-preview-link" href="https://ue070924-source.github.io/matomarun-site/" target="_blank" rel="noopener" aria-label="まとまるんの公開サイトを開く（新しいタブ）">
+              公開サイトを開く <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="detail-case" id="japan-coffee" aria-labelledby="case-coffee">
+          <span class="eyebrow">コーヒー店のデモサイト</span>
+          <h2 id="case-coffee" lang="en">JAPAN COFFEE</h2>
+          <p>コーヒーの写真で店の雰囲気を伝え、メニューと店舗情報へ進めるようにしました。</p>
+          <div class="site-preview">
+            <div class="site-preview-bar" aria-hidden="true"></div>
+            <div class="site-preview-screen">
+              <img src="./assets/works-japan-coffee.webp" alt="JAPAN COFFEEのコーヒー店サイトのトップ画面" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
+            <a class="site-preview-link" href="https://ue070924-source.github.io/japan-cofe-2.0/" target="_blank" rel="noopener" aria-label="JAPAN COFFEEの公開サイトを開く（新しいタブ）">
+              公開サイトを開く <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
 
         <section class="detail-box" aria-labelledby="works-contact" data-reveal data-consultation-target>
           <span class="eyebrow" lang="en" aria-hidden="true">CONTACT</span>
@@ -291,6 +226,10 @@
           <a href="./contact.html">お問い合わせ</a>
         </nav>
       </div>
+      <nav class="wrap footer-info" aria-label="法務情報">
+        <a href="./privacy.html">プライバシーポリシー</a>
+        <a href="./tokushoho.html">特定商取引法に基づく表記</a>
+      </nav>
     </footer>
 
     <div class="mobile-consultation" hidden>

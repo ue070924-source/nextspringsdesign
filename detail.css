@@ -218,3 +218,13 @@
     --preview-scale: .29;
   }
 }
+
+@media (max-width: 380px) {
+  .works-page .header-inner {
+    gap: 8px;
+  }
+
+  .works-page .header-inner .button {
+    padding-inline: 10px;
+  }
+}
