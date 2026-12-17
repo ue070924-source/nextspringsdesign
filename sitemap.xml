@@ -1,14 +1,2 @@
-<?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://ue070924-source.github.io/nextspringsdesign/</loc>
-  </url>
-  <url>
-    <loc>https://ue070924-source.github.io/nextspringsdesign/works.html</loc>
-  </url>
-  <url>
-    <loc>https://ue070924-source.github.io/nextspringsdesign/contact.html</loc>
-  </url>
-  <url><loc>https://ue070924-source.github.io/nextspringsdesign/privacy.html</loc></url>
-  <url><loc>https://ue070924-source.github.io/nextspringsdesign/tokushoho.html</loc></url>
-</urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"></urlset>
